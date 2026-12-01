@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #fff3cd;
+    color: #000000;
+}
+
+.portfolio-header {
+    background-color: #fff3cd;
+    border: 2px solid #808080;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+
+.brand-title {
+    
+    font-size: 16px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.hero-section {
+    background-color: #fff3cd;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 110px 180px 130px 180px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.greeting-badge {
+    background: linear-gradient(90deg, #4fd1c5 0%, #cbd5e0 100%);
+    color: #000000;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 12px 24px;
+    border-radius: 25px 25px 25px 4px;
+    margin-bottom: 18px;
+}
+
+.hero-heading {
+    font-size: 36px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: 24px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.btn-primary {
+    background-color: #FFA500;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+
+}
+
+.btn-secondary {
+    background-color: #000000;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+}
+
+.hero-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-img {
+    width: 220px;
+    height: 290px;
+
+    border-radius: 50%;
+}
+
+.about-section {
+    background-color: #ffb3b3;
+    padding: 60px 20px 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.about-heading {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 18px;
+}
+
+.about-description {
+    max-width: 680px;
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+.btn-top {
+    background-color: #4fd1c5;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 10px 24px;
+    border-radius: 6px;
+}

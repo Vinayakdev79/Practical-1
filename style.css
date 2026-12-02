@@ -24,7 +24,6 @@ body {
 
 
 .brand-title {
-    
     font-size: 16px;
     font-weight: 700;
     color: #000000;
@@ -122,11 +121,10 @@ body {
     justify-content: center;
     align-items: center;
 }
-
+/* Yhan se likhna hau  */
 .profile-img {
     width: 220px;
     height: 290px;
-
     border-radius: 50%;
 }
 
